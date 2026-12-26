@@ -46,4 +46,4 @@ Windows 可改用 `py smart_parking_complete.py`。請先在終端機切換至�
 
 ## 檔案
 - smart_parking_complete.py：完整原始碼，繁體中文註解。
-- README.md：功能、操作及資料結構說明。
+- README.md：功能、操作及資料結構說明
